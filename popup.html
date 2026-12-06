@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Extension Manager</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="title-row">
+      <h1>Extensions</h1>
+      <div class="actions">
+        <button id="reload-dev" class="icon-btn" type="button" title="Reload unpacked extensions" aria-label="Reload unpacked extensions">
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M8 2.5a5.5 5.5 0 1 0 4.38 2.16.5.5 0 0 1 .8-.6A6.5 6.5 0 1 1 8 1.5c1.54 0 2.95.54 4.06 1.44V1.5a.5.5 0 0 1 1 0v2.8a.5.5 0 0 1-.5.5H9.8a.5.5 0 0 1 0-1h1.56A5.48 5.48 0 0 0 8 2.5z"/>
+          </svg>
+        </button>
+        <button id="open-extensions" class="icon-btn" type="button" title="Manage extensions" aria-label="Open browser extensions page">
+          <svg viewBox="0 0 16 16" width="14" height="14" aria-hidden="true" focusable="false">
+            <path fill="currentColor" d="M9.5 2a.5.5 0 0 0 0 1H12.3L6.15 9.15a.5.5 0 1 0 .7.7L13 3.71V6.5a.5.5 0 0 0 1 0v-4a.5.5 0 0 0-.5-.5h-4z"/>
+            <path fill="currentColor" d="M3.5 3A1.5 1.5 0 0 0 2 4.5v8A1.5 1.5 0 0 0 3.5 14h8a1.5 1.5 0 0 0 1.5-1.5V8a.5.5 0 0 0-1 0v4.5a.5.5 0 0 1-.5.5h-8a.5.5 0 0 1-.5-.5v-8a.5.5 0 0 1 .5-.5H8a.5.5 0 0 0 0-1H3.5z"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+    <input id="search" class="search" type="search" placeholder="Search..." autocomplete="off" spellcheck="false" aria-label="Search extensions">
+  </header>
+
+  <ul id="ext-list" class="ext-list" aria-label="Extensions"></ul>
+  <div id="empty" class="empty" hidden>No extensions found.</div>
+
+  <script src="popup.js"></script>
+</body>
+</html>
